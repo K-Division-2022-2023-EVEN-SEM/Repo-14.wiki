@@ -1,16 +1,16 @@
-4.1 Establishing Functions
+# 4.1 Establishing Functions
 Sl.No | Function
 -- | --
-1 | Indication
+1 | Indicators
 2 | Machine On\Off
-3 | Timer
-4 | 
-5 | 
-6 | 
-7 | 
-8 | 
-9 | 
-10 | 
+3 | able to stand
+4 | able to walk
+5 | able to hold yoga poses for certain time
+6 | able to bent waist
+7 | bot should be properly balanced
+8 | stopwatch and timer
+9 | able to perform exercises
+10 | able to perform exercises
 11 | 
 12 | 
 13 | 
@@ -19,26 +19,14 @@ Sl.No | Function
 # 2.Function Tree
 ![Screenshot (129)](https://user-images.githubusercontent.com/130999163/234993345-05e85f5c-79fe-4739-9b5a-f0dcf9cb507a.png)
 
-
-| SI.no | sub-function |means 1| Means 2| Means 3| Means 4|
-|--|--|--|--|--|--|
-|1.|motor|stepper motor | dc motor | servo motor | 
-|2.|Casing material |metal sheets |plastic | Foam board  | acrylic material|
-|3.|indicator | buzzer | LCD display | led | speaker
-|4.|display interaction | 
-|5.|power supply | battery | 
-
-
 Subfunctions | Means 1 | Means 2 | Means 3 | Means 4
 -- | -- | -- | -- | --
 Motor | servo | stepper | dc motor |  
 indicator | buzzer | LCD screen display | speaker | led indicator
 casing material | acrylic | metal sheet | foam sheet | plastic
-interaction | screen | button | bluetooth | automatic
+interaction | screen | button | Bluetooth | automatic
 
-<!--EndFragment-->
-</body>
-</html>
+
 
 dc motor --
 servo motor -- ![image](https://user-images.githubusercontent.com/130999163/234983995-3d04b135-b332-488b-9efa-6d673b38f062.png)
