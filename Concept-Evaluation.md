@@ -45,7 +45,7 @@ Design | Objective | Score Allocated | Justification for the Score
   | durability | 8- | Less durable due to the use of shafts
   | Cost | 5+ | Cheaper
 
-### 5.3 Product Architecture
+# 5.3 Product Architecture
 ## 5.3.1 Function Clustering
 ## 5.3.2 Interaction between subsystems
 Subsystem 1 | Subsystem 2 | Subsystem 3
