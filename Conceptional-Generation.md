@@ -14,6 +14,8 @@ Sl.No | Function
 11 | 
 12 | 
 13 | 
+![WhatsApp Image 2023-05-04 at 20 33 23](https://user-images.githubusercontent.com/130999163/236251208-1f900f3d-7d4c-48bd-a325-9aec293d41a4.jpg)
+
 14 | 
 
 # 2.Function Tree
@@ -28,14 +30,14 @@ interaction | screen | button | Bluetooth | automatic
 
 
 
-dc motor --
+|||dc motor --
 servo motor -- ![image](https://user-images.githubusercontent.com/130999163/234983995-3d04b135-b332-488b-9efa-6d673b38f062.png)
 stepper motor --![images](https://user-images.githubusercontent.com/130999163/234981001-33de50c6-27cf-4460-bad5-983003bb186f.jpg)
 acrylic --![images](https://user-images.githubusercontent.com/130999163/234982647-529cd1c3-a010-4584-93f4-6046826083ea.jpg)
 plastic material -![images](https://user-images.githubusercontent.com/130999163/234981001-33de50c6-27cf-4460-bad5-983003bb186f.jpg)
 acrylic material ![download](https://user-images.githubusercontent.com/130999163/234980801-c71e2f96-69e1-4da3-b454-290abd23d67c.jpg)
 bluetooth slave-![images](https://user-images.githubusercontent.com/130999163/234980212-440f7e16-1c03-4355-8c08-bbe59a1724b1.jpg)
-foam board-![download](https://user-images.githubusercontent.com/130999163/234981498-f1060154-597e-49ae-9ed0-44bb7abd8076.jpg)
+foam board-![download](https://user-images.githubusercontent.com/130999163/234981498-f1060154-597e-49ae-9ed0-44bb7abd8076.jpg)|||
 
 
 
