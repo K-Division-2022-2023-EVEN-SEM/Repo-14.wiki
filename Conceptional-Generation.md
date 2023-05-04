@@ -3,17 +3,14 @@ Sl.No | Function
 -- | --
 1 | Indicators
 2 | Machine On\Off
-3 | able to stand
-4 | able to walk
-5 | able to hold yoga poses for certain time
-6 | able to bent waist
-7 | bot should be properly balanced
-8 | stopwatch and timer
-9 | able to perform exercises
-10 | able to perform exercises
-11 | 
-12 | 
-13 | 
+3 | It should indicate which asana it is performing.
+4 | It should give voice commands.
+5 | Able to hold yoga poses for certain time
+6 | Able to bent waist.
+7 | Both the legs should coordinate accordingly.
+
+
+
 ![WhatsApp Image 2023-05-04 at 20 33 23](https://user-images.githubusercontent.com/130999163/236251208-1f900f3d-7d4c-48bd-a325-9aec293d41a4.jpg)
 
 14 | 
