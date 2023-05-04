@@ -8,6 +8,8 @@ Sl.No | Function
 5 | Able to hold yoga poses for certain time
 6 | Able to bent waist.
 7 | Both the legs should coordinate accordingly.
+8 | Able to perform yoga and exercise postures.
+9 | timer
 
 
 
